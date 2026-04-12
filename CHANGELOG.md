@@ -1,3 +1,12 @@
+# [2.6.0](https://github.com/Hydra-Network/Bromine/compare/v2.5.2...v2.6.0) (2026-04-12)
+
+
+### Features
+
+* yay nice settings ([fecd11a](https://github.com/Hydra-Network/Bromine/commit/fecd11aa85e50fea690d33ab45deb9b7503c5a0b))
+
+
+
 ## [2.5.2](https://github.com/Hydra-Network/Bromine/compare/v2.5.1...v2.5.2) (2026-03-17)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * update for new change sin hydra-assets ([ff33e7e](https://github.com/Hydra-Network/Bromine/commit/ff33e7e1a6376f7b23b32bb30deae07a203be48a))
-
-
-
-# [2.3.0](https://github.com/Hydra-Network/Bromine/compare/v2.2.1...v2.3.0) (2026-02-24)
-
-
-### Features
-
-* new status page ([9711429](https://github.com/Hydra-Network/Bromine/commit/9711429356d14ca7fa7a212aa193390a1bcdb607))
 
 
 
