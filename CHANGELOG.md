@@ -1,3 +1,12 @@
+## [2.8.2](https://github.com/Hydra-Network/Bromine/compare/v2.8.1...v2.8.2) (2026-04-12)
+
+
+### Bug Fixes
+
+* wuso ([bedc8ec](https://github.com/Hydra-Network/Bromine/commit/bedc8ec39d0f9098877ad5cde0f2ef615e23bb4f))
+
+
+
 ## [2.8.1](https://github.com/Hydra-Network/Bromine/compare/v2.8.0...v2.8.1) (2026-04-12)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * better wisp ([921209a](https://github.com/Hydra-Network/Bromine/commit/921209a5f2fbee19901a93c7e12d4b7dce06bf48))
-
-
-
-# [2.6.0](https://github.com/Hydra-Network/Bromine/compare/v2.5.2...v2.6.0) (2026-04-12)
-
-
-### Features
-
-* yay nice settings ([fecd11a](https://github.com/Hydra-Network/Bromine/commit/fecd11aa85e50fea690d33ab45deb9b7503c5a0b))
 
 
 
