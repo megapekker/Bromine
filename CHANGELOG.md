@@ -1,3 +1,12 @@
+## [2.7.1](https://github.com/Hydra-Network/Bromine/compare/v2.7.0...v2.7.1) (2026-04-12)
+
+
+### Bug Fixes
+
+* ci ([2a79f47](https://github.com/Hydra-Network/Bromine/commit/2a79f4780796744079f095bade06f93348e1da8b))
+
+
+
 # [2.7.0](https://github.com/Hydra-Network/Bromine/compare/v2.6.0...v2.7.0) (2026-04-12)
 
 
@@ -31,15 +40,6 @@
 ### Bug Fixes
 
 * infinite scroll ([ef4a2c2](https://github.com/Hydra-Network/Bromine/commit/ef4a2c29ac277663888cb005df69bce818e53a14))
-
-
-
-# [2.5.0](https://github.com/Hydra-Network/Bromine/compare/v2.4.0...v2.5.0) (2026-02-28)
-
-
-### Features
-
-* better games ui ([fdf4b9c](https://github.com/Hydra-Network/Bromine/commit/fdf4b9c6c89f2962730110b29a251c3b944ad216))
 
 
 
