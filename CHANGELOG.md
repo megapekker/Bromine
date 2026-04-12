@@ -1,3 +1,12 @@
+# [2.7.0](https://github.com/Hydra-Network/Bromine/compare/v2.6.0...v2.7.0) (2026-04-12)
+
+
+### Features
+
+* better wisp ([921209a](https://github.com/Hydra-Network/Bromine/commit/921209a5f2fbee19901a93c7e12d4b7dce06bf48))
+
+
+
 # [2.6.0](https://github.com/Hydra-Network/Bromine/compare/v2.5.2...v2.6.0) (2026-04-12)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * better games ui ([fdf4b9c](https://github.com/Hydra-Network/Bromine/commit/fdf4b9c6c89f2962730110b29a251c3b944ad216))
-
-
-
-# [2.4.0](https://github.com/Hydra-Network/Bromine/compare/v2.3.0...v2.4.0) (2026-02-28)
-
-
-### Features
-
-* update for new change sin hydra-assets ([ff33e7e](https://github.com/Hydra-Network/Bromine/commit/ff33e7e1a6376f7b23b32bb30deae07a203be48a))
 
 
 
