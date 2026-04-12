@@ -1,3 +1,12 @@
+## [2.8.1](https://github.com/Hydra-Network/Bromine/compare/v2.8.0...v2.8.1) (2026-04-12)
+
+
+### Bug Fixes
+
+* env ([decd3b2](https://github.com/Hydra-Network/Bromine/commit/decd3b2c5b17947bfac8afd342ddfa99582727d7))
+
+
+
 # [2.8.0](https://github.com/Hydra-Network/Bromine/compare/v2.7.1...v2.8.0) (2026-04-12)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * yay nice settings ([fecd11a](https://github.com/Hydra-Network/Bromine/commit/fecd11aa85e50fea690d33ab45deb9b7503c5a0b))
-
-
-
-## [2.5.2](https://github.com/Hydra-Network/Bromine/compare/v2.5.1...v2.5.2) (2026-03-17)
-
-
-### Bug Fixes
-
-* we still using galxy.autos for some reason ([6c3ca5d](https://github.com/Hydra-Network/Bromine/commit/6c3ca5dd669cd7cae1633561c3991226e80281cb))
 
 
 
