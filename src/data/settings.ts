@@ -11,7 +11,7 @@ function getFilterOptimize(): boolean {
 
 function getHostWisp(): string {
 	if (typeof window !== "undefined") {
-		return (window.location.protocol === "https:" ? "wss://" : "ws://") + window.location.hostname;
+		return (window.location.protocol === "https:" ? "wss://" : "ws://") + window.location.hostname + ":6001/";
 	}
 	return "wss://wisp.galxy.it.com/";
 }
