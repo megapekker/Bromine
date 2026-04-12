@@ -1,3 +1,12 @@
+# [2.8.0](https://github.com/Hydra-Network/Bromine/compare/v2.7.1...v2.8.0) (2026-04-12)
+
+
+### Features
+
+* fix git ignore ([d76c484](https://github.com/Hydra-Network/Bromine/commit/d76c4841ef5d411485a3bbe17e8760e38aba6acf))
+
+
+
 ## [2.7.1](https://github.com/Hydra-Network/Bromine/compare/v2.7.0...v2.7.1) (2026-04-12)
 
 
@@ -31,15 +40,6 @@
 ### Bug Fixes
 
 * we still using galxy.autos for some reason ([6c3ca5d](https://github.com/Hydra-Network/Bromine/commit/6c3ca5dd669cd7cae1633561c3991226e80281cb))
-
-
-
-## [2.5.1](https://github.com/Hydra-Network/Bromine/compare/v2.5.0...v2.5.1) (2026-02-28)
-
-
-### Bug Fixes
-
-* infinite scroll ([ef4a2c2](https://github.com/Hydra-Network/Bromine/commit/ef4a2c29ac277663888cb005df69bce818e53a14))
 
 
 
