@@ -27,4 +27,3 @@ pnpm-debug.log*
 .netlify
 dist
 .wrangler
-.env
