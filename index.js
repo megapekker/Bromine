@@ -31,6 +31,21 @@ const wisp = await createMrrowisp()
 	.port(6001)
 	.v2(false)
 	.dns(["9.9.9.9"])
+	.onReady(() => {
+		console.log("Server is ready!");
+	})
+	.onError((err) => {
+		console.error("Server error:", err);
+	})
+	.onExit((code, signal) => {
+		console.log(`Server exited (code: ${code}, signal: ${signal})`);
+	})
+	.onStdout((data) => {
+		console.log(`[mrrowisp] ${data}`);
+	})
+	.onStderr((data) => {
+		console.error(`[mrrowisp] ${data}`);
+	})
 	.start();
 
 
