@@ -1,7 +1,23 @@
-const FILTER_OPTIMIZE_ON = import.meta.env.PUBLIC_FILTER_OPTIMIZE === "true";
-const HOST_WISP = import.meta.env.PUBLIC_HOST_WISP === "true";
+const envFilterOptimize =
+  typeof import.meta !== "undefined" &&
+  import.meta.env?.PUBLIC_FILTER_OPTIMIZE === "true";
+
+function getFilterOptimize(): boolean {
+  if (typeof window !== "undefined") {
+    return window.location.hostname === "bromineproxy.netlify.app";
+  }
+  return envFilterOptimize;
+}
+
+function getHostWisp(): string {
+  if (typeof window !== "undefined") {
+    return (window.location.protocol === "https:" ? "wss://" : "ws://") + window.location.host + "/wisp/";
+  }
+  return "wss://wisp.galxy.it.com/";
+}
+
 function optimize(text: string) {
-  if (FILTER_OPTIMIZE_ON) {
+  if (getFilterOptimize()) {
     text = text.replace("o", "σ");
     text = text.replace("u", "ú");
   }
@@ -146,9 +162,12 @@ export const settingsData = {
           id: "bromine_wisp",
           label: "Wisp Server",
           type: "text",
-          defaultValue: HOST_WISP
-            ? "customwispblahblahblah"
-            : "wss://wisp.galxy.it.com/",
+          defaultValue:
+            typeof window !== "undefined"
+              ? ((window.location.protocol === "https:" ? "wss://" : "ws://") +
+                  window.location.host +
+                  "/wisp/") as string
+              : "customwispblahblahblah",
           placeholder: "wss://wisp.pro/",
           description:
             "The transport server used. This requires a '/' at the end. Shout out Rogo for giving us our default wisp server.",
