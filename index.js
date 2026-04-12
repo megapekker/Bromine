@@ -1,24 +1,19 @@
-import { server as wisp } from "@mercuryworkshop/wisp-js/server";
+import { createMrrowisp } from "mrrowisp";
+
 import express from "express";
-import { existsSync } from "fs";
 import { $ } from "bun";
 
 const PORT = parseInt(process.env.PORT) || 8080;
 const NODE_ENV = process.env.NODE_ENV || "production";
 const PUBLIC_HOST_WISP = process.env.PUBLIC_HOST_WISP === "true";
 
-// Check if dist exists, if not, use Bun Shell to build
-if (!existsSync("./dist")) {
-	console.log("Dist directory not found. Running build...");
-	await $`bun run build`;
-}
+await $`bun run build`;
 
 const app = express();
 
 app.use(express.static("dist"));
 
 
-wisp.options.dns_result_order = "ipv4first";
 
 const server = app.listen(PORT, () => {
 	console.log(`Server running in ${NODE_ENV} mode`);
@@ -31,10 +26,21 @@ const server = app.listen(PORT, () => {
 	}
 });
 
-server.on("upgrade", (req, socket, head) => {
-	if (PUBLIC_HOST_WISP && req.url.startsWith("/wisp")) {
-		wisp.routeRequest(req, socket, head);
-	} else {
-		socket.destroy();
-	}
-});
+// Basic start and stop
+const wisp = await createMrrowisp()
+	.port(6001)
+	.v2(false)
+	.dns(["9.9.9.9"])
+	.start();
+
+
+process.on("SIGINT", shutdown);
+process.on("SIGTERM", shutdown);
+
+async function shutdown() {
+	console.log("SIGTERM signal received: closing HTTP server");
+	server.close();
+	await wisp.stop();
+	process.exit(0);
+}
+// later
